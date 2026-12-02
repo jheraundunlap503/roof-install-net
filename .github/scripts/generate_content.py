@@ -174,15 +174,55 @@ def fetch_pexels_image(keyword):
         return '', ''
 
 
+# Google's Nov/Dec 2026 core updates explicitly target mass-produced,
+# templated content and doorway pages, i.e. pages that would be
+# interchangeable if you swapped the keyword. Every ktype gets its own
+# anti-doorway instruction so a city page isn't just a service page
+# with the city name swapped in, and an faq page isn't the same
+# "what does Reddit say" skeleton every time.
+TYPE_GUIDANCE = {
+    'city': (
+        'This is a city-specific page. It is the highest-risk page type for looking '
+        'like a templated "doorway" page, so it must contain at least 3 facts that are '
+        'specific to this exact city and would be WRONG if copy-pasted onto a different '
+        "city's page: the real permit office or process for this city (from the VERIFIED "
+        'SOURCES if one covers it), any HOA/zoning quirk specific to this city, and a '
+        'genuine local detail (named neighborhoods, climate/elevation note, typical lot '
+        'size or roof type prevalent there). Do not pad with generic Arizona boilerplate '
+        'that could apply to any city in the list.'
+    ),
+    'service': (
+        'This is a service page. Anchor it in concrete specifics of this exact service '
+        '(materials, install steps, typical timeline, failure modes) rather than general '
+        'roofing advice that would read the same on any other service page.'
+    ),
+    'faq': (
+        'This is an FAQ-style page. Do not default to a fixed "what does Reddit get right '
+        'vs wrong" skeleton. Pick whichever structure actually fits this keyword best: a '
+        'myth-busting FAQ, a comparison FAQ, a troubleshooting FAQ, or a straightforward Q&A. '
+        'The goal is a page that reads as written for this specific question, not a template '
+        'with the keyword swapped in.'
+    ),
+    'blog': (
+        'Write toward the specific angle in this keyword, not generic roofing advice that '
+        "could sit under a different title. If a claim here would be equally true of a "
+        'different blog post on this site, cut it or make it specific.'
+    ),
+}
+
+
 def build_prompt(keyword, ktype, slug, image_url, image_alt, sources, internal_pages):
     today_str = now().strftime('%Y-%m-%d')
     scheduled = sched_date()
     source_block = '\n'.join(f'- {title}: {url}' for url, title in sources)
     internal_block = '\n'.join(f'- {title}: {path}' for path, title in internal_pages)
+    type_note = TYPE_GUIDANCE.get(ktype, TYPE_GUIDANCE['blog'])
 
     return f"""You are writing content for roofinstall.net — an independent homeowner resource for the U.S. roofing industry. Primary focus: Arizona / Phoenix metro East Valley.
 
 Write a complete, publish-ready markdown article for this keyword: "{keyword}"
+
+ANTI-DOORWAY RULE (non-negotiable): Google's current core updates penalize entire sites for mass-produced, templated pages — ones that would be interchangeable if you swapped the keyword. {type_note}
 
 VERIFIED SOURCES — these were retrieved by a live web search and are the ONLY URLs you may cite:
 {source_block}

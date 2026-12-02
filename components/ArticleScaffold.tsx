@@ -33,7 +33,10 @@ export function ArticleScaffold({
         <h1>{title}</h1>
         <p className="lede">{description}</p>
         <div className="metadata">
-          <span>By {byline}</span>
+          <span>
+            By {byline} &middot;{" "}
+            <Link href="/about/#editorial-standards">how we research and review this</Link>
+          </span>
           {date ? <span>{date}</span> : null}
         </div>
       </header>

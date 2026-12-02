@@ -33,6 +33,19 @@ export default function AboutPage() {
             source-backed claims, and plain language. The site tells homeowners
             when they may not need a new roof.
           </p>
+          <h2 id="editorial-standards">How this content is made</h2>
+          <p>
+            Articles are drafted with AI-assisted research, limited to a fixed
+            list of trade, government, and manufacturer sources (NRCA, EPA,
+            NOAA, GAF, Owens Corning, CertainTeed, and similar). Every citation
+            is checked against a source we actually retrieved, never invented.
+          </p>
+          <p>
+            No draft is published automatically. A human reviews every article
+            for accuracy, checks every citation and number by hand, and removes
+            a review flag before it can be scheduled. Nothing goes live without
+            that review.
+          </p>
         </div>
       </section>
     </div>
