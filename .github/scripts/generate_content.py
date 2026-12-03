@@ -57,8 +57,12 @@ WEB_SEARCH_TOOL = {
     'allowed_domains': ALLOWED_SOURCE_DOMAINS,
 }
 
-MARKDOWN_LINK = re.compile(r'\[([^\]]+)\]\((https?://[^)\s]+)\)')
+# Government doc URLs sometimes carry a literal "(BUR)"-style parenthetical in the
+# filename. A regex that stops at the first ")" truncates those mid-URL and corrupts
+# the surrounding sentence, so this allows one level of balanced parens inside the URL.
+MARKDOWN_LINK = re.compile(r'\[([^\]]+)\]\((https?://(?:[^()\s]|\([^()\s]*\))+)\)')
 INTERNAL_LINK = re.compile(r'\[([^\]]+)\]\((/(?:blog|services|cities)/[^)/]+)/?\)')
+SITE_DOMAIN = re.compile(r'https?://(?:www\.)?roofinstall\.net(?=/)')
 
 CONTENT_DIR = {
     'blog':    'content/blog',
@@ -450,6 +454,17 @@ def strip_emdashes(text):
     return text.replace(' — ', ', ').replace('—', ', ')
 
 
+def normalize_internal_links(markdown):
+    """Fold an absolute https://roofinstall.net/... link down to a relative path.
+
+    The model is told to use relative internal links but occasionally writes the
+    full domain instead. Left alone, validate_links() treats that as an external
+    citation, fails to find it in the verified-sources set, and strips it, even
+    though it points at a real page on this site.
+    """
+    return SITE_DOMAIN.sub('', markdown)
+
+
 def save_article(ktype, slug, content):
     directory = CONTENT_DIR.get(ktype, 'content/blog')
     os.makedirs(directory, exist_ok=True)
@@ -502,6 +517,7 @@ def main():
             content, verified, valid_paths = generate_article(kw, kt, slug, image_url, image_alt)
 
             content = strip_emdashes(content)
+            content = normalize_internal_links(content)
 
             content, dead = validate_links(content, verified)
             live = len(set(m.group(2) for m in MARKDOWN_LINK.finditer(content)))
