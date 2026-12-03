@@ -4,7 +4,6 @@ slug: do-i-need-a-permit-to-repair-my-roof-in-arizona
 date: 2026-12-02
 published: false
 scheduled_date:
-review_flags: unreviewed - verify every citation, all numbers, and voice before approving
 meta_title: "Roof Repair Permits in Arizona: When You Need One"
 meta_description: "Find out when Arizona roof repairs require a permit, which cities have different rules, and what happens if you skip one."
 primary_keyword: do i need a permit to repair my roof in arizona

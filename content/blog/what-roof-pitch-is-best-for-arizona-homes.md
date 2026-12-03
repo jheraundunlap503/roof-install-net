@@ -4,7 +4,6 @@ slug: what-roof-pitch-is-best-for-arizona-homes
 date: 2026-12-02
 published: false
 scheduled_date:
-review_flags: unreviewed - verify every citation, all numbers, and voice before approving
 meta_title: "Best Roof Pitch for Arizona Homes | Phoenix Guide"
 meta_description: "What roof pitch works best in Arizona? Low slope, medium, or steep? Here's what actually matters for heat, monsoons, and your roofing material."
 primary_keyword: what roof pitch is best for arizona homes

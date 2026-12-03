@@ -4,7 +4,6 @@ slug: arizona-roofing-contractor-deposit-scams
 date: 2026-12-02
 published: false
 scheduled_date:
-review_flags: unreviewed - verify every citation, all numbers, and voice before approving
 meta_title: "Arizona Roofing Contractor Deposit Scams Explained"
 meta_description: "Arizona deposit scams cost homeowners thousands. Learn the legal deposit limits, red flags, and exactly how to recover your money through the AZ ROC."
 primary_keyword: arizona roofing contractor deposit scams
@@ -122,7 +121,7 @@ If you are dealing with storm-related roof damage and want context on how legiti
 The ROC's [Before You Hire a Contractor](https://roc.az.gov/before-hire) page links directly to the license search. You are looking for:
 
 1. Active status (not expired, suspended, or revoked)
-2. The correct license classification for residential roofing (the [license classifications page](https://roc.az.gov/license-classifications) explains the difference between CR-15 residential contractor classifications and commercial work)
+2. The correct license classification for residential roofing (the [license classifications page](https://roc.az.gov/license-classifications) explains the difference between CR-42 residential roofing classifications and commercial work)
 3. A match between the company name on the license and the name on the contract you are about to sign
 
 A contractor who operates under multiple trade names or whose paperwork uses a different entity name than the ROC license is a red flag worth investigating before payment.

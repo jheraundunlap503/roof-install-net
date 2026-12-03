@@ -4,7 +4,6 @@ slug: roof-inspection-avondale-az
 date: 2026-12-02
 published: false
 scheduled_date:
-review_flags: unreviewed - verify every citation, all numbers, and voice before approving
 meta_title: "Roof Inspection Avondale AZ: What to Expect"
 meta_description: "What a roof inspection in Avondale, AZ actually covers, what it costs, and when you need one before monsoon season hits."
 primary_keyword: roof inspection avondale az
@@ -86,12 +85,7 @@ For context on what happens after an inspection confirms replacement is needed, 
 
 **In Arizona, anyone who performs roofing work for compensation must hold a license from the Arizona Registrar of Contractors (ROC). An inspector who also performs repairs falls under that requirement.**
 
-The ROC issues several [license classifications](https://roc.az.gov/license-classifications) relevant to roofing. For residential work in Avondale, the classifications to look for are:
-
-- **CR-15** -- Residential roofing contractor
-- **C-17** -- Flat roofing (applies to foam and built-up systems)
-
-You can verify any contractor's license at the ROC website before they set foot on your roof. The [ROC workmanship standards](https://roc.az.gov/sites/default/files/2024-03/minimum_workmanship_standards_0.pdf) set minimum installation and repair requirements that also define what a deficiency looks like during inspection -- knowing these standards helps you read an inspection report critically.
+The ROC's relevant [license classification](https://roc.az.gov/license-classifications) for roofing work, tile or foam, is CR-42 (Roofing). You can verify any contractor's license at the ROC website before they set foot on your roof. The [ROC workmanship standards](https://roc.az.gov/sites/default/files/2024-03/minimum_workmanship_standards_0.pdf) set minimum installation and repair requirements that also define what a deficiency looks like during inspection -- knowing these standards helps you read an inspection report critically.
 
 For more on what a valid Arizona roofing license actually covers, see our guide to [verifying an Arizona roofing contractor's license](/blog/arizona-roofing-contractor-license/).
 
@@ -166,7 +160,7 @@ Minor repairs -- replacing a few broken tiles, re-sealing pipe boots, clearing s
 Steps:
 
 1. Search the ROC license lookup for the contractor's name or license number
-2. Confirm the license is active and covers the work type (CR-15 for residential, C-17 for flat/foam)
+2. Confirm the license is active and covers the work type (CR-42 for roofing, residential or foam)
 3. Check BBB complaint history -- the [BBB residential roofing listings near Avondale](https://www.bbb.org/us/az/avondale/category/residential-roofing) show complaint counts alongside accreditation status
 4. Ask for a sample inspection report before booking -- a professional inspector uses written documentation with photographs, not a verbal summary
 5. Confirm they carry general liability and workers' compensation insurance

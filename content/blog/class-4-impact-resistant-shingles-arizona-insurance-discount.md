@@ -4,7 +4,6 @@ slug: class-4-impact-resistant-shingles-arizona-insurance-discount
 date: 2026-12-02
 published: false
 scheduled_date:
-review_flags: unreviewed - verify every citation, all numbers, and voice before approving
 meta_title: "Class 4 Shingles Arizona: Insurance Discounts Explained"
 meta_description: "Class 4 impact resistant shingles can unlock real insurance discounts in Arizona. Here's what carriers actually require and what to verify before you buy."
 primary_keyword: class 4 impact resistant shingles arizona insurance discount
@@ -129,7 +128,7 @@ What the permit process does for you in this context: when your carrier asks for
 
 Substitution at material delivery is a real problem. A contractor bids a Class 4 product, then shows up with a standard architectural shingle because "it's what the distributor had." You don't know the difference by looking at the installed roof. The contract should name the product: "GAF Timberline ArmorShield II, Class 4 UL 2218" not just "impact-resistant shingle." The shingle wrapper photo taken at delivery is your best documentation.
 
-Verify the contractor's ROC license before signing. Arizona Revised Statutes require roofing contractors to hold a C-39 license through the Registrar of Contractors. For what that license covers and how to verify it, see [Arizona Roofing Contractor License: What Homeowners Should Verify](/blog/arizona-roofing-contractor-license/).
+Verify the contractor's ROC license before signing. Arizona Revised Statutes require roofing contractors to hold a CR-42 license through the Registrar of Contractors. For what that license covers and how to verify it, see [Arizona Roofing Contractor License: What Homeowners Should Verify](/blog/arizona-roofing-contractor-license/).
 
 ---
 

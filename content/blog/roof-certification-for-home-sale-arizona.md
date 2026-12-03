@@ -4,7 +4,6 @@ slug: roof-certification-for-home-sale-arizona
 date: 2026-12-02
 published: false
 scheduled_date:
-review_flags: unreviewed - verify every citation, all numbers, and voice before approving
 meta_title: "Roof Certification for Home Sale Arizona: Seller Guide"
 meta_description: "What Arizona sellers actually need for a roof certification before closing. What it costs, who does it, and when you don't need a new roof."
 primary_keyword: roof certification for home sale arizona
@@ -35,7 +34,7 @@ The certification is a private document between a buyer, seller, and their respe
 
 ### Roofing Contractors
 
-The [Arizona Registrar of Contractors](https://roc.az.gov/sites/default/files/2022-07/License%20Classification%20Requirements_6.8.20_0.pdf) licenses residential roofing contractors under classification CR-15 (residential roofing). A CR-15 licensee is authorized to install, repair, and inspect roofing systems on residential structures. When a contractor issues a certification, they are doing so under their license and bond. The ROC can take disciplinary action against a contractor who issues a fraudulent or negligent certification.
+The [Arizona Registrar of Contractors](https://roc.az.gov/sites/default/files/2022-07/License%20Classification%20Requirements_6.8.20_0.pdf) licenses residential roofing contractors under classification CR-42 (residential roofing). A CR-42 licensee is authorized to install, repair, and inspect roofing systems on residential structures. When a contractor issues a certification, they are doing so under their license and bond. The ROC can take disciplinary action against a contractor who issues a fraudulent or negligent certification.
 
 Sellers should verify the contractor's ROC license is current and in good standing before accepting any certification they issue, particularly if that contractor is also the one offering to do repairs. That combination of roles creates an obvious conflict.
 
@@ -113,7 +112,7 @@ If you are selling a home with a tile roof that is 15 to 25 years old but has be
 
 The sequence that benefits sellers:
 
-1. Order a certification from a licensed CR-15 contractor or BTR-registered home inspector. Confirm their license at [roc.az.gov](https://roc.az.gov/sites/default/files/2022-07/License%20Classification%20Requirements_6.8.20_0.pdf) or the BTR website.
+1. Order a certification from a licensed CR-42 contractor or BTR-registered home inspector. Confirm their license at [roc.az.gov](https://roc.az.gov/sites/default/files/2022-07/License%20Classification%20Requirements_6.8.20_0.pdf) or the BTR website.
 2. Ask upfront what language they use if the roof is in marginal but serviceable condition.
 3. If they flag repairs, get a second opinion from a separate licensed contractor before authorizing work.
 4. Keep all documentation: the certification itself, any permit records for prior re-roofing, and manufacturer information on the existing roof system.
@@ -152,7 +151,7 @@ If the roof condition turns out to require a permit for repair or partial re-roo
 No. There is no Arizona statute or standard purchase contract that mandates a roof certification. The requirement comes from lenders (especially FHA and VA), insurers, or buyer-negotiated contract terms.
 
 **Q: Can a home inspector issue a roof certification in Arizona, or does it have to be a roofer?**
-Both can issue one. The [BTR registration requirements for home inspectors](https://btr.az.gov/sites/default/files/documents/files/home_inspector_registration-3.7.22.pdf) authorize inspectors to assess roof condition, but many lenders specifically require a licensed roofing contractor under the [ROC's CR-15 classification](https://roc.az.gov/sites/default/files/2022-07/License%20Classification%20Requirements_6.8.20_0.pdf). Ask the buyer's lender before spending money.
+Both can issue one. The [BTR registration requirements for home inspectors](https://btr.az.gov/sites/default/files/documents/files/home_inspector_registration-3.7.22.pdf) authorize inspectors to assess roof condition, but many lenders specifically require a licensed roofing contractor under the [ROC's CR-42 classification](https://roc.az.gov/sites/default/files/2022-07/License%20Classification%20Requirements_6.8.20_0.pdf). Ask the buyer's lender before spending money.
 
 **Q: My tile roof is 22 years old but has never leaked. Will it pass a certification?**
 Possibly. The tile itself may look fine, but the underlayment beneath most 22-year-old tile roofs in the East Valley is at or past its design life. A contractor doing a thorough inspection will assess underlayment condition, not just tile surface. Some certify it with a short remaining life; others will not certify at all. Getting an inspection before listing tells you where you stand with time to respond.

@@ -4,7 +4,6 @@ slug: tile-roof-replacement-queen-creek-az
 date: 2026-12-02
 published: false
 scheduled_date:
-review_flags: unreviewed - verify every citation, all numbers, and voice before approving
 meta_title: "Tile Roof Replacement Queen Creek AZ (2026)"
 meta_description: "What Queen Creek homeowners actually pay for tile roof replacement, how the job runs, and when you don't need a full replacement."
 primary_keyword: tile roof replacement queen creek az
@@ -62,7 +61,7 @@ For a broader cost breakdown across East Valley markets, see our [Roof Replaceme
 
 ### Phase 1: Permit and HOA approval
 
-Maricopa County requires a building permit for a full roof replacement. The [Maricopa County residential construction permit process](https://www.maricopa.gov/1674/Residential-Construction) requires submittal of the contractor's license number, project scope, and material specifications. Most Queen Creek communities are unincorporated Maricopa County, though some areas near the Town of Queen Creek border fall under Town jurisdiction -- confirm with your contractor which authority issues the permit. Permit fees are structured under the [Arizona Department of Housing fee schedule](https://housing.az.gov/resources/fee-schedule-2024-2025) for state-regulated work.
+Maricopa County requires a building permit for a full roof replacement. The [Maricopa County residential construction permit process](https://www.maricopa.gov/1674/Residential-Construction) requires submittal of the contractor's license number, project scope, and material specifications. Most Queen Creek communities are unincorporated Maricopa County, though some areas near the Town of Queen Creek border fall under Town jurisdiction -- confirm with your contractor which authority issues the permit, since permit fees are set by whichever one applies to your property, not a single statewide schedule.
 
 If your home is in an HOA (Encanterra, Monteña, Legado, Hastings Farms, etc.), you will also need written architectural approval before the crew starts. Most Queen Creek HOAs specify tile profile, color family, and sometimes manufacturer. Get that approval in writing before signing a contract.
 

@@ -4,7 +4,6 @@ slug: roof-replacement-cost-anthem-az
 date: 2026-12-02
 published: false
 scheduled_date:
-review_flags: unreviewed - verify every citation, all numbers, and voice before approving
 meta_title: "Roof Replacement Cost Anthem AZ: 2026 Guide"
 meta_description: "What does roof replacement cost in Anthem, AZ? Real 2026 price ranges by material, permit process, HOA rules, and how to hire a licensed roofer."
 primary_keyword: roof replacement cost anthem az
@@ -127,11 +126,11 @@ See [how do I know if my roof needs to be replaced?](/blog/how-do-i-know-if-my-r
 
 ## How do I verify a roofer is licensed to work in Anthem?
 
-**All roofing contractors working in Arizona must hold a license from the Arizona Registrar of Contractors (ROC). For residential roofing, the relevant license class is CR-15 (Roofing). Verifying this license takes about 60 seconds on the ROC website and should be a non-negotiable step before you sign anything.**
+**All roofing contractors working in Arizona must hold a license from the Arizona Registrar of Contractors (ROC). For residential roofing, the relevant license class is CR-42 (Roofing). Verifying this license takes about 60 seconds on the ROC website and should be a non-negotiable step before you sign anything.**
 
 The [Arizona ROC's "Before You Hire a Contractor" guidance](https://roc.az.gov/before-hire) recommends confirming the license number, the name it is registered under, and that the license is active and not suspended. The ROC also maintains a complaint history database -- a roofer with multiple unresolved complaints is worth walking away from.
 
-Additionally, the [ROC license classifications page](https://roc.az.gov/license-classifications) clarifies exactly what a CR-15 roofing license authorizes, which is helpful if a contractor claims their general contractor license covers roofing (it may, but verify the specific classification).
+Additionally, the [ROC license classifications page](https://roc.az.gov/license-classifications) clarifies exactly what a CR-42 roofing license authorizes, which is helpful if a contractor claims their general contractor license covers roofing (it may, but verify the specific classification).
 
 For a full walkthrough of what to check and what to ask, see our guide on [Arizona roofing contractor license: what homeowners should verify](/blog/arizona-roofing-contractor-license/).
 

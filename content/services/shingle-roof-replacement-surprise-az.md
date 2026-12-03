@@ -4,7 +4,6 @@ slug: shingle-roof-replacement-surprise-az
 date: 2026-12-02
 published: false
 scheduled_date:
-review_flags: unreviewed - verify every citation, all numbers, and voice before approving
 meta_title: "Shingle Roof Replacement Surprise AZ | 2026 Guide"
 meta_description: "Shingle roof replacement in Surprise, AZ: real costs, install steps, permit rules, and how to pick a licensed contractor. Honest homeowner guide."
 primary_keyword: shingle roof replacement surprise az
@@ -136,9 +135,9 @@ For a detailed timeline breakdown, see [how long a roof replacement takes in Ari
 
 ## How do you verify a roofing contractor is licensed in Surprise, AZ?
 
-**Any contractor performing a roof replacement in Surprise must hold an active Arizona Registrar of Contractors (ROC) license. For shingle roofing, that is a Residential General (R-1) or a Residential Small Commercial (CR-9) classification. Verification takes 60 seconds at roc.az.gov.**
+**Any contractor performing a roof replacement in Surprise must hold an active Arizona Registrar of Contractors (ROC) license under the CR-42 roofing classification. Verification takes 60 seconds at roc.az.gov.**
 
-The [ROC license classification requirements](https://roc.az.gov/sites/default/files/2022-07/License%20Classification%20Requirements_6.8.20_0.pdf) define exactly what each license type covers. An R-1 license authorizes the full scope of residential roofing work including tear-off, decking repair, flashing, and shingle installation.
+The [ROC license classification requirements](https://roc.az.gov/sites/default/files/2022-07/License%20Classification%20Requirements_6.8.20_0.pdf) define exactly what the classification covers. A CR-42 license authorizes the full scope of residential roofing work including tear-off, decking repair, flashing, and shingle installation.
 
 Steps to verify before signing anything:
 
@@ -203,7 +202,7 @@ Realistically 15 to 20 years, not the 25 to 30 years on the packaging. UV index 
 Only if there is currently one layer on the roof, bringing the total to two. Arizona code mirrors the IRC limit of two total layers. Two layers already in place means mandatory full tear-off. Even where a second layer is code-permissible, it traps heat, reduces new shingle lifespan, and masks decking damage. Most experienced contractors recommend full tear-off regardless.
 
 **How do I find a licensed shingle roofer in Surprise, AZ?**
-Search roc.az.gov for active R-1 or CR-9 license holders. Cross-reference with manufacturer directories: [GAF's Surprise contractor list](https://www.gaf.com/en-us/roofing-contractors/residential/usa/az/surprise) and the [Owens Corning Surprise contractor directory](https://www.owenscorning.com/en-us/roofing/contractors/locations/az/surprise) both filter for certified contractors. Always verify the ROC number directly -- manufacturer directories do not update in real time.
+Search roc.az.gov for active CR-42 license holders. Cross-reference with manufacturer directories: [GAF's Surprise contractor list](https://www.gaf.com/en-us/roofing-contractors/residential/usa/az/surprise) and the [Owens Corning Surprise contractor directory](https://www.owenscorning.com/en-us/roofing/contractors/locations/az/surprise) both filter for certified contractors. Always verify the ROC number directly -- manufacturer directories do not update in real time.
 
 **What is the best time of year to replace a shingle roof in Surprise?**
 October through April is the most practical window. Temperatures are moderate, afternoon storm risk is low, and crews can complete tear-off and dry-in without racing against monsoon pop-ups. Replacement during June through September is possible but requires careful daily weather monitoring, and responsible contractors will not leave open decking exposed overnight during active monsoon season.

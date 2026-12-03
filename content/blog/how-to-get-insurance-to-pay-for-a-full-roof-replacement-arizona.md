@@ -4,7 +4,6 @@ slug: how-to-get-insurance-to-pay-for-a-full-roof-replacement-arizona
 date: 2026-12-02
 published: false
 scheduled_date:
-review_flags: unreviewed - verify every citation, all numbers, and voice before approving
 meta_title: "Get Insurance to Pay for Roof Replacement in AZ"
 meta_description: "Step-by-step guide for Arizona homeowners on how to get insurance to pay for a full roof replacement after storm or hail damage."
 primary_keyword: how to get insurance to pay for a full roof replacement arizona

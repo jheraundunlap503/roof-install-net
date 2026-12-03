@@ -4,7 +4,6 @@ slug: mobile-home-roof-coating-arizona
 date: 2026-12-02
 published: false
 scheduled_date:
-review_flags: unreviewed - verify every citation, all numbers, and voice before approving
 meta_title: "Mobile Home Roof Coating Arizona: Honest Guide"
 meta_description: "Mobile home roof coating in Arizona: what coating types work, what they cost, permit rules, and when coating beats replacement."
 primary_keyword: mobile home roof coating arizona
@@ -83,9 +82,9 @@ For comparison, a full roof replacement on a manufactured home costs significant
 
 ## What contractor license is required to coat a mobile home roof in Arizona?
 
-**Contractors performing roof coating on manufactured homes in Arizona must hold an ROC license. The applicable classification for roofing work is the CR-15 (Roofing) license. Unlicensed contractors are common in mobile home parks and represent real financial risk.**
+**Contractors performing roof coating on manufactured homes in Arizona must hold an ROC license. The applicable classification for roofing work is the CR-42 (Roofing) license. Unlicensed contractors are common in mobile home parks and represent real financial risk.**
 
-The [Arizona Registrar of Contractors license classifications page](https://roc.az.gov/license-classifications) lists CR-15 as the classification covering roofing work. Any contractor applying a roof coating to your manufactured home as a paid service must carry this license. You can verify any contractor's license at the ROC website before signing anything.
+The [Arizona Registrar of Contractors license classifications page](https://roc.az.gov/license-classifications) lists CR-42 as the classification covering roofing work. Any contractor applying a roof coating to your manufactured home as a paid service must carry this license. You can verify any contractor's license at the ROC website before signing anything.
 
 There is a separate layer here unique to manufactured housing. Contractors doing work that triggers an ADOH installation permit must also be registered with the Arizona Department of Housing. The [ADOH fee schedule 2024-2025](https://housing.az.gov/resources/fee-schedule-2024-2025) lists fees applicable to manufactured housing permits, including installation work. If a contractor cannot explain both their ROC license and whether an ADOH permit is needed, that is a problem.
 
