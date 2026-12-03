@@ -38,7 +38,7 @@ Arizona law requires contractors to be licensed before performing roofing work. 
 
 ### What ROC license classification covers residential roofing in Phoenix?
 
-The [Arizona ROC license classifications](https://roc.az.gov/license-classifications) separate commercial and residential roofing. For a standard Phoenix-area home, look for a C-39 (Roofing) classification. Flat or foam roofing uses a different classification, so confirm the contractor holds the right one for your specific project type.
+The [Arizona ROC license classifications](https://roc.az.gov/license-classifications) separate commercial and residential roofing. For a standard Phoenix-area home, look for a CR-42 (Roofing) classification, which covers residential roofing including flat or foam systems.
 
 After the ROC check, cross-reference with the [BBB's roofing contractor listings for Phoenix](https://www.bbb.org/us/az/phoenix/category/roofing-contractors). BBB accreditation is not a guarantee of quality, but the complaint history and response pattern tell you how a contractor handles problems after the job is done, which is what matters most.
 

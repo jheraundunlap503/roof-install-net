@@ -156,4 +156,4 @@ Yes. Many roofing contractors offer financing through third-party lenders such a
 
 ### How do I know if my roofer is licensed in Arizona?
 
-Search the contractor's name or license number directly on the [Arizona Registrar of Contractors public database at roc.az.gov](https://roc.az.gov/). Verify that the license is active, covers the correct trade classification for roofing (C-39), and has no open disciplinary actions. This takes less than two minutes and is one of the most important steps you can take before signing any contract.
+Search the contractor's name or license number directly on the [Arizona Registrar of Contractors public database at roc.az.gov](https://roc.az.gov/). Verify that the license is active, covers the correct trade classification for roofing (CR-42), and has no open disciplinary actions. This takes less than two minutes and is one of the most important steps you can take before signing any contract.

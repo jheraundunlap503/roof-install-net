@@ -173,7 +173,7 @@ For full-replacement projects, concrete tile or clay tile offers the best balanc
 
 ### How do I know if my roofer is licensed in Arizona?
 
-Search the [Arizona Registrar of Contractors license lookup](https://roc.az.gov) using the contractor's name or ROC number. Verify that the license is active, that the classification matches roofing work (CR-15 for commercial roofing, R-15 for residential), and that there are no open disciplinary actions. This takes less than two minutes and is one of the most important steps you can take before signing a contract.
+Search the [Arizona Registrar of Contractors license lookup](https://roc.az.gov) using the contractor's name or ROC number. Verify that the license is active, that the classification matches roofing work (CR-42, covering both commercial and residential roofing), and that there are no open disciplinary actions. This takes less than two minutes and is one of the most important steps you can take before signing a contract.
 
 ---
 
