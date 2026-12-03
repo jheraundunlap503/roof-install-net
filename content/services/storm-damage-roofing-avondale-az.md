@@ -3,7 +3,7 @@ title: "Storm Damage Roofing Avondale AZ: What Homeowners Need to Know"
 slug: storm-damage-roofing-avondale-az
 date: 2026-12-02
 published: false
-scheduled_date:
+scheduled_date: 2026-12-16
 meta_title: "Storm Damage Roofing Avondale AZ | 2026 Guide"
 meta_description: "Storm damage roofing in Avondale AZ: how to inspect, what gets replaced, what insurance covers, and how to avoid post-storm scams."
 primary_keyword: storm damage roofing avondale az

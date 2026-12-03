@@ -3,7 +3,7 @@ title: "Synthetic Underlayment vs Felt in Arizona: Which One Belongs Under Your 
 slug: synthetic-underlayment-vs-felt-arizona
 date: 2026-12-02
 published: false
-scheduled_date:
+scheduled_date: 2026-12-11
 meta_title: "Synthetic vs Felt Underlayment in Arizona | Roofinstall.net"
 meta_description: "Arizona's UV index and monsoon season make this choice matter. Here's what synthetic underlayment vs felt actually means for Phoenix-area homeowners."
 primary_keyword: synthetic underlayment vs felt arizona

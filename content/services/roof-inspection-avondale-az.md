@@ -3,7 +3,7 @@ title: "Roof Inspection in Avondale, AZ: What Homeowners Need to Know"
 slug: roof-inspection-avondale-az
 date: 2026-12-02
 published: false
-scheduled_date:
+scheduled_date: 2026-12-14
 meta_title: "Roof Inspection Avondale AZ: What to Expect"
 meta_description: "What a roof inspection in Avondale, AZ actually covers, what it costs, and when you need one before monsoon season hits."
 primary_keyword: roof inspection avondale az

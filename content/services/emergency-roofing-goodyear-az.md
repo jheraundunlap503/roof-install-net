@@ -3,7 +3,7 @@ title: "Emergency Roofing Goodyear AZ: What to Do When Minutes Matter"
 slug: emergency-roofing-goodyear-az
 date: 2026-12-02
 published: false
-scheduled_date:
+scheduled_date: 2026-12-13
 meta_title: "Emergency Roofing Goodyear AZ: What to Do First"
 meta_description: "Emergency roofing in Goodyear AZ after a monsoon or blowoff. What to do, what to tarp, how to hire fast without getting scammed."
 primary_keyword: emergency roofing goodyear az

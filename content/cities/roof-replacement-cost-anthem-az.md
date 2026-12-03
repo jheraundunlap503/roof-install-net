@@ -3,7 +3,7 @@ title: "Roof Replacement Cost Anthem AZ: 2026 Pricing Guide"
 slug: roof-replacement-cost-anthem-az
 date: 2026-12-02
 published: false
-scheduled_date:
+scheduled_date: 2026-12-18
 meta_title: "Roof Replacement Cost Anthem AZ: 2026 Guide"
 meta_description: "What does roof replacement cost in Anthem, AZ? Real 2026 price ranges by material, permit process, HOA rules, and how to hire a licensed roofer."
 primary_keyword: roof replacement cost anthem az

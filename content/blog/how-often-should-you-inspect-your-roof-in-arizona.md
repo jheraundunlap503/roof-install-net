@@ -3,7 +3,7 @@ title: "How Often Should You Inspect Your Roof in Arizona"
 slug: how-often-should-you-inspect-your-roof-in-arizona
 date: 2026-12-02
 published: false
-scheduled_date:
+scheduled_date: 2026-12-07
 meta_title: "How Often to Inspect Your Roof in Arizona"
 meta_description: "Arizona homeowners need more frequent roof inspections than the national average. Here's the exact schedule for Phoenix metro and East Valley homes."
 primary_keyword: how often should you inspect your roof in arizona
