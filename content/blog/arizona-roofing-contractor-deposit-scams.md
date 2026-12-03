@@ -2,7 +2,7 @@
 title: "Arizona Roofing Contractor Deposit Scams: What Homeowners Must Know"
 slug: arizona-roofing-contractor-deposit-scams
 date: 2026-12-02
-published: false
+published: true
 scheduled_date: 2026-12-03
 meta_title: "Arizona Roofing Contractor Deposit Scams Explained"
 meta_description: "Arizona deposit scams cost homeowners thousands. Learn the legal deposit limits, red flags, and exactly how to recover your money through the AZ ROC."
