@@ -2,7 +2,7 @@
 title: "Best Roof Color for Arizona Heat: What Actually Works"
 slug: best-roof-color-for-arizona-heat
 date: 2026-12-02
-published: false
+published: true
 scheduled_date: 2026-12-04
 meta_title: "Best Roof Color for Arizona Heat (2026 Guide)"
 meta_description: "Which roof color keeps an Arizona home cooler? Real data on reflectance, material differences, HOA limits, and what to expect on your energy bill."
