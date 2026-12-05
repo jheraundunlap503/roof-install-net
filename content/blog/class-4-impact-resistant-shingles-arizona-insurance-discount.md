@@ -2,7 +2,7 @@
 title: "Class 4 Impact Resistant Shingles Arizona Insurance Discount: What Homeowners Actually Need to Know"
 slug: class-4-impact-resistant-shingles-arizona-insurance-discount
 date: 2026-12-02
-published: false
+published: true
 scheduled_date: 2026-12-05
 meta_title: "Class 4 Shingles Arizona: Insurance Discounts Explained"
 meta_description: "Class 4 impact resistant shingles can unlock real insurance discounts in Arizona. Here's what carriers actually require and what to verify before you buy."
