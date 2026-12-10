@@ -2,7 +2,7 @@
 title: "Mobile Home Roof Coating Arizona: What Homeowners Need to Know"
 slug: mobile-home-roof-coating-arizona
 date: 2026-12-02
-published: false
+published: true
 scheduled_date: 2026-12-09
 meta_title: "Mobile Home Roof Coating Arizona: Honest Guide"
 meta_description: "Mobile home roof coating in Arizona: what coating types work, what they cost, permit rules, and when coating beats replacement."
