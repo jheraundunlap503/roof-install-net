@@ -2,7 +2,7 @@
 title: "Roof Certification for Home Sale Arizona: What Sellers Actually Need"
 slug: roof-certification-for-home-sale-arizona
 date: 2026-12-02
-published: false
+published: true
 scheduled_date: 2026-12-10
 meta_title: "Roof Certification for Home Sale Arizona: Seller Guide"
 meta_description: "What Arizona sellers actually need for a roof certification before closing. What it costs, who does it, and when you don't need a new roof."
