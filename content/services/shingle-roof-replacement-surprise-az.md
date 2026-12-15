@@ -2,7 +2,7 @@
 title: "Shingle Roof Replacement in Surprise, AZ"
 slug: shingle-roof-replacement-surprise-az
 date: 2026-12-02
-published: false
+published: true
 scheduled_date: 2026-12-15
 meta_title: "Shingle Roof Replacement Surprise AZ | 2026 Guide"
 meta_description: "Shingle roof replacement in Surprise, AZ: real costs, install steps, permit rules, and how to pick a licensed contractor. Honest homeowner guide."
