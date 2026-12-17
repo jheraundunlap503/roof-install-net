@@ -2,7 +2,7 @@
 title: "Tile Roof Replacement in Queen Creek, AZ"
 slug: tile-roof-replacement-queen-creek-az
 date: 2026-12-02
-published: false
+published: true
 scheduled_date: 2026-12-17
 meta_title: "Tile Roof Replacement Queen Creek AZ (2026)"
 meta_description: "What Queen Creek homeowners actually pay for tile roof replacement, how the job runs, and when you don't need a full replacement."
