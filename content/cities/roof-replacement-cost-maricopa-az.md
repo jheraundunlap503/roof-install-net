@@ -2,7 +2,7 @@
 title: "Roof Replacement Cost Maricopa AZ: 2026 Pricing Guide"
 slug: roof-replacement-cost-maricopa-az
 date: 2026-12-02
-published: false
+published: true
 scheduled_date: 2026-12-19
 meta_title: "Roof Replacement Cost Maricopa AZ (2026 Guide)"
 meta_description: "What homeowners in Maricopa, AZ actually pay for roof replacement in 2026. Permits, materials, HOA rules, and local cost factors explained."
